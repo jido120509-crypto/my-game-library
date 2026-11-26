@@ -1,9 +1,10 @@
 <!DOCTYPE html>
-<html lang="en-us">
+<html lang="ko">
   <head>
+    <meta name="q2u-build" content="playtest-2ee3f9bcad0e8f">
     <meta charset="utf-8">
     <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
-    <title>Unity Web Player | Quark to Universe</title>
+    <title>Quark to Universe · 플레이테스트</title>
     <link rel="shortcut icon" href="TemplateData/favicon.ico">
     <link rel="stylesheet" href="TemplateData/style.css">
   </head>
@@ -20,7 +21,7 @@
       <div id="unity-footer">
         <div id="unity-logo-title-footer"></div>
         <div id="unity-fullscreen-button"></div>
-        <div id="unity-build-title">Quark to Universe</div>
+        <div id="unity-build-title">Quark to Universe · 플레이테스트</div>
       </div>
     </div>
     <script>
@@ -51,13 +52,13 @@
         updateBannerVisibility();
       }
 
-      var buildUrl = "Build";
-      var loaderUrl = buildUrl + "/WebBuild.loader.js";
+      var buildUrl = "Build/playtest-2ee3f9bcad0e8f";
+      var loaderUrl = buildUrl + "/WebPlaytest.loader.js";
       var config = {
         arguments: [],
-        dataUrl: buildUrl + "/WebBuild.data",
-        frameworkUrl: buildUrl + "/WebBuild.framework.js",
-        codeUrl: buildUrl + "/WebBuild.wasm",
+        dataUrl: buildUrl + "/WebPlaytest.data",
+        frameworkUrl: buildUrl + "/WebPlaytest.framework.js",
+        codeUrl: buildUrl + "/WebPlaytest.wasm",
         streamingAssetsUrl: "StreamingAssets",
         companyName: "DefaultCompany",
         productName: "Quark to Universe",

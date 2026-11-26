@@ -1,0 +1,32 @@
+{
+  "build": "playtest-2ee3f9bcad0e8f",
+  "scene": "GameScene",
+  "studyCount": 497,
+  "compression": "none",
+  "artifacts": [
+    {
+      "name": "WebPlaytest.data",
+      "bytes": 15508872,
+      "sha256": "76db797212751a40c3aa6ef15df5e62242b4d06139f46a58206d4d189f68c9a0",
+      "path": "Build/playtest-2ee3f9bcad0e8f/WebPlaytest.data"
+    },
+    {
+      "name": "WebPlaytest.framework.js",
+      "bytes": 463061,
+      "sha256": "d910186bff293831b3bc6fdf06069b3b780c592f5da2236d300b4559c6c3bcbc",
+      "path": "Build/playtest-2ee3f9bcad0e8f/WebPlaytest.framework.js"
+    },
+    {
+      "name": "WebPlaytest.loader.js",
+      "bytes": 26454,
+      "sha256": "7f41804d1fa5c0a81d6cd7a1417e91baf224f3571463118647cdba0712983e51",
+      "path": "Build/playtest-2ee3f9bcad0e8f/WebPlaytest.loader.js"
+    },
+    {
+      "name": "WebPlaytest.wasm",
+      "bytes": 48409326,
+      "sha256": "1d39cf06c7fe62a27525a08e6cb7e942fee9d42f58f26f4ed99ba1912ed77ebd",
+      "path": "Build/playtest-2ee3f9bcad0e8f/WebPlaytest.wasm"
+    }
+  ]
+}
