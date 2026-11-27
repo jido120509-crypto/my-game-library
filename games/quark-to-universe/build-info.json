@@ -1,32 +1,32 @@
 {
-  "build": "playtest2-hotfix-e275af3708c6da",
+  "build": "playtest2-research-ccb4e36c185872",
   "studyCount": 510,
   "compression": "none",
   "scene": "GameScene",
   "artifacts": [
     {
       "name": "WebGL.data",
-      "bytes": 15527427,
-      "sha256": "de1a4164322e54ea77f9fd01557c9f6b6dfbca5ec98112397231112e208f3821",
-      "path": "Build/playtest2-hotfix-e275af3708c6da/WebGL.data"
+      "bytes": 15528529,
+      "sha256": "f6134ffb66bb8cca1ac4149586dba18775ab52705c0c34605bbd4fc6699a4fc0",
+      "path": "Build/playtest2-research-ccb4e36c185872/WebGL.data"
     },
     {
       "name": "WebGL.framework.js",
       "bytes": 463422,
       "sha256": "f7455a1172406eae2a62d0ac12a069460f76e71c88f665e6d1d8e2971ece2e6a",
-      "path": "Build/playtest2-hotfix-e275af3708c6da/WebGL.framework.js"
+      "path": "Build/playtest2-research-ccb4e36c185872/WebGL.framework.js"
     },
     {
       "name": "WebGL.loader.js",
       "bytes": 26454,
-      "sha256": "1edf92b7e2c100441e24089c966f222db046226e4df6d4f58bf5979cf93c6ed7",
-      "path": "Build/playtest2-hotfix-e275af3708c6da/WebGL.loader.js"
+      "sha256": "0a31c4ad87cd64eae073dbbdc8d8647680fe00f44a4281103b1ef724edf6289f",
+      "path": "Build/playtest2-research-ccb4e36c185872/WebGL.loader.js"
     },
     {
       "name": "WebGL.wasm",
-      "bytes": 48525512,
-      "sha256": "0618a02cec573555af354667c1237a11b3e5ca8926b6375d2f603eaed658a6c5",
-      "path": "Build/playtest2-hotfix-e275af3708c6da/WebGL.wasm"
+      "bytes": 48532733,
+      "sha256": "66a3b36a9f7bd14df7c1efe97607025d4252630e97e5ccb4f9e220751425f8a9",
+      "path": "Build/playtest2-research-ccb4e36c185872/WebGL.wasm"
     }
   ]
 }
